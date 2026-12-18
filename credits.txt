@@ -3,6 +3,7 @@ TaraPlay credits
 Nepali voice: ngo-nepali-tts-v1, Nepal Get Online. Apache License 2.0. https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1
 English voice: Kokoro-82M, hexgrad. Apache License 2.0. https://huggingface.co/hexgrad/Kokoro-82M
 Fonts: Baloo 2 and Mukta, Ek Type. SIL Open Font License 1.1. https://github.com/EkType
+Music: written for TaraPlay. Tunes to play along with are traditional melodies, and the Ode to Joy by Beethoven.
 Pictures: Fluent Emoji, Microsoft, and our own drawings. https://github.com/microsoft/fluentui-emoji
 
 Fluent Emoji licence (MIT)
